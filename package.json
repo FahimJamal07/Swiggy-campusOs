@@ -1,0 +1,16 @@
+{
+  "name": "swiggy-campusos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Swiggy CampusOS (Food for Thought 2.0) — Live Swiggy MCP + Split-Screen Demo Studio",
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "typecheck": "npm run typecheck --prefix server && npm run typecheck --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
